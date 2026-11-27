@@ -12,4 +12,5 @@ Go Blue! :)
   implementations.
 - **Project 3:** Log manager for timestamp, category, and
   keyword searches with an editable excerpt list.
-- **Project 4:** Incoming.
+- **Project 4:** Zookeeper, a C++ program that connects animal enclosures with
+  a minimum spanning tree and finds approximate and exact tours.
